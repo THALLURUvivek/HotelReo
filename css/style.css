@@ -32,9 +32,11 @@ img{
 /* ==========================================
    HERO SECTION
 ========================================== */
-
 .hero-section{
+
     min-height:100vh;
+
+    padding-top:100px;
 
     background:
     linear-gradient(
@@ -50,7 +52,6 @@ img{
     display:flex;
     align-items:center;
 }
-
 .hero-content{
     color:#ffffff;
 }

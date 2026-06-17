@@ -501,8 +501,16 @@ body{
 
 /* PASSWORD */
 
+/* PASSWORD */
+
 .password-wrapper{
     position:relative;
+}
+
+.password-wrapper .form-control{
+
+    padding-right:60px !important;
+
 }
 
 .toggle-password{
@@ -514,9 +522,31 @@ body{
 
     transform:translateY(-50%);
 
+    width:35px;
+    height:35px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
     color:#94a3b8;
 
     cursor:pointer;
+
+    transition:.3s ease;
+
+    z-index:10;
+}
+
+.toggle-password:hover{
+
+    background:
+    rgba(255,255,255,.08);
+
+    color:#38bdf8;
+
 }
 
 /* ==========================================
@@ -789,5 +819,24 @@ body{
 .signup-link a:hover{
 
     color:#8b5cf6;
+
+}
+
+@media(max-width:576px){
+
+    .d-flex.justify-content-between.align-items-center{
+
+        flex-wrap:nowrap;
+
+        gap:15px;
+
+    }
+
+    .form-check-label,
+    .forgot-password a{
+
+        font-size:13px;
+
+    }
 
 }
